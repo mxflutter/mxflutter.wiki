@@ -1,7 +1,6 @@
-## 总体目标和方向
+#  总体目标和方向
 * 使用JS开发，扩展 Flutter 的开发阵营，实现 Flutter 动态化，
-* 支持 Dart 开发编译为JS直接运行，实现同一套 Dart 代码支持 AOT 编译Native，JS编译支持动态化，支持iOS/Android/Web多平台。
-
+* 支持业务由 Dart 开发，使用mxjsbuilder编译为JS直接运行，实现同一套 Dart 代码同时支持 AOT 编译为 Native APP，也可以编译为JS支持动态化。
 
 ## 总体路线图
 
